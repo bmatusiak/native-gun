@@ -1,0 +1,15 @@
+{
+  "name": "native-gun",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Community",
+  "type": "commonjs",
+  "main": "index.js",
+  "dependencies": {
+    "native-sea": "github:bmatusiak/native-sea",
+    "gun": "github:amark/gun",
+    "gun-rebuild": "github:bmatusiak/gun-rebuild",
+    "gun-rebuild-sea": "github:bmatusiak/gun-rebuild-sea"
+  }
+}
